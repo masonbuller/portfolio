@@ -1,82 +1,81 @@
-import React from "react";
-import '@fortawesome/free-regular-svg-icons'
+
+import '@fortawesome/free-regular-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faReact, faDocker, faPython } from '@fortawesome/free-brands-svg-icons';
+import {
+    faCode,
+    faScrewdriverWrench,
+    faLaptopCode
+} from '@fortawesome/free-solid-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
-const labelsFirst = [
-    "Java",
-    "Visual Basic",
+const programmingLanguages = [
     "C#",
-    "HTML5",
-    "CSS3",
+    "VB.NET",
     "SQL",
-    "Java Server Pages",
-    "JavaScript",
-    "React",
+    "HTML",
+    "CSS"
 ];
 
-const labelsSecond = [
-    "Problem-Solving",
-    "Collaboration",
-    "Teamwork",
-    "Quick Learning",
-    "Critical Thinking",
-    "Time Management",
-    "Creativity",
-    "Customer Service"
-];
-
-const labelsThird = [
+const toolsTechnologies = [
     "GitHub",
+    "Jenkins",
     "GitHub Actions",
-    "Bootstrap",
-    "Python",
-    "Tailwind CSS",
-    "UI/UX Design",
-    "Databasing"
+    "Visual Studio",
+    "Fortify",
+    "Sonatype"
+];
+
+const softwareEngineering = [
+    "Unit Testing",
+    "Regression Testing",
+    "Debugging",
+    "Log Analysis",
+    "Troubleshooting",
+    "CI/CD",
+    "Dependency Management",
+    "Security Vulnerability Remediation"
 ];
 
 function Expertise() {
     return (
-    <div className="container" id="skills">
-        <div className="skills-container">
-            <h1>Skills</h1>
-            <div className="skills-grid">
-                <div className="skill">
-                    <FontAwesomeIcon icon={faReact} size="3x"/>
-                    <h3>Programming Languages</h3>
-                    <div className="flex-chips">
-                        {labelsFirst.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
-                    </div>
-                </div>
+        <div className="container" id="skills">
+            <div className="skills-container">
+                <h1>Skills</h1>
 
-                <div className="skill">
-                    <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>Soft Skills</h3>
-                    <p></p>
-                    <div className="flex-chips">
-                        {labelsSecond.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
+                <div className="skills-grid">
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faCode} size="3x"/>
+                        <h3>Programming Languages</h3>
+                        <div className="flex-chips">
+                            {programmingLanguages.map((label) => (
+                                <Chip key={label} className="chip" label={label} />
+                            ))}
+                        </div>
                     </div>
-                </div>
 
-                <div className="skill">
-                    <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>Additional Experience</h3>
-                    <div className="flex-chips">
-                        {labelsThird.map((label, index) => (
-                            <Chip key={index} className='chip' label={label} />
-                        ))}
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faScrewdriverWrench} size="3x"/>
+                        <h3>Tools & Technologies</h3>
+                        <div className="flex-chips">
+                            {toolsTechnologies.map((label) => (
+                                <Chip key={label} className="chip" label={label} />
+                            ))}
+                        </div>
+                    </div>
+
+                    <div className="skill">
+                        <FontAwesomeIcon icon={faLaptopCode} size="3x"/>
+                        <h3>Software Engineering</h3>
+                        <div className="flex-chips">
+                            {softwareEngineering.map((label) => (
+                                <Chip key={label} className="chip" label={label} />
+                            ))}
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
     );
 }
 

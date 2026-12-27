@@ -1,6 +1,6 @@
-import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import LocationOnIcon from '@mui/icons-material/LocationOn';
 import '../assets/styles/Main.scss';
 import avatar from "../assets/images/cropped_circle_image.png";
 
@@ -17,8 +17,14 @@ function Main() {
             <a href="https://github.com/masonbuller" target="_blank" rel="noreferrer"><GitHubIcon/></a>
             <a href="https://www.linkedin.com/in/masonbuller/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
+
           <h1>Mason Buller</h1>
           <p>Software Developer</p>
+
+          <div className="location">
+            <LocationOnIcon />
+            <span>Milwaukee, WI | Open to opportunities in Chicago, IL</span>
+          </div>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/masonbuller" target="_blank" rel="noreferrer"><GitHubIcon/></a>
