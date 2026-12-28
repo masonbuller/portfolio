@@ -33,8 +33,17 @@
         }
     }
 
-.location svg {
-    color: white;
+.location  {
+    display: flex;
+
+    svg {
+        color: white;
+    }
+
+    h3 {
+        font-size: .5em;
+        opacity: 80%;
+    }
 }
 
     .mobile_social_icons {
