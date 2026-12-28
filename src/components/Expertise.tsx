@@ -1,5 +1,3 @@
-
-import '@fortawesome/free-regular-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
     faCode,
@@ -45,7 +43,7 @@ function Expertise() {
 
                 <div className="skills-grid">
                     <div className="skill">
-                        <FontAwesomeIcon icon={faCode} size="3x"/>
+                        <FontAwesomeIcon icon={faCode} size="3x" />
                         <h3>Programming Languages</h3>
                         <div className="flex-chips">
                             {programmingLanguages.map((label) => (
@@ -55,7 +53,7 @@ function Expertise() {
                     </div>
 
                     <div className="skill">
-                        <FontAwesomeIcon icon={faScrewdriverWrench} size="3x"/>
+                        <FontAwesomeIcon icon={faScrewdriverWrench} size="3x" />
                         <h3>Tools & Technologies</h3>
                         <div className="flex-chips">
                             {toolsTechnologies.map((label) => (
@@ -65,7 +63,7 @@ function Expertise() {
                     </div>
 
                     <div className="skill">
-                        <FontAwesomeIcon icon={faLaptopCode} size="3x"/>
+                        <FontAwesomeIcon icon={faLaptopCode} size="3x" />
                         <h3>Software Engineering</h3>
                         <div className="flex-chips">
                             {softwareEngineering.map((label) => (
