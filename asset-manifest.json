@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.ccc6d394.css",
+    "main.css": "/portfolio/static/css/main.b5ba0481.css",
     "main.js": "/portfolio/static/js/main.a04ac2bc.js",
     "static/js/87.af2737ba.chunk.js": "/portfolio/static/js/87.af2737ba.chunk.js",
     "static/media/moffat_bay.png": "/portfolio/static/media/moffat_bay.929ca6586656a7ca8036.png",
@@ -11,12 +11,12 @@
     "static/media/cropped_circle_image.png": "/portfolio/static/media/cropped_circle_image.8b054bacc7b425ef653e.png",
     "static/media/crime_analysis.png": "/portfolio/static/media/crime_analysis.b9197f817703840e65e5.png",
     "index.html": "/portfolio/index.html",
-    "main.ccc6d394.css.map": "/portfolio/static/css/main.ccc6d394.css.map",
+    "main.b5ba0481.css.map": "/portfolio/static/css/main.b5ba0481.css.map",
     "main.a04ac2bc.js.map": "/portfolio/static/js/main.a04ac2bc.js.map",
     "87.af2737ba.chunk.js.map": "/portfolio/static/js/87.af2737ba.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ccc6d394.css",
+    "static/css/main.b5ba0481.css",
     "static/js/main.a04ac2bc.js"
   ]
 }
