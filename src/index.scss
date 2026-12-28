@@ -158,7 +158,7 @@ p, a, h1, h2, h3, h4, h5, label, button {
 }
 
 /* keeps skill chips aligned at bottom */
-.work-card .flex-chips {
+.flex-chips {
   margin-top: auto;
 }
 
@@ -177,6 +177,10 @@ p, a, h1, h2, h3, h4, h5, label, button {
 
   .navigation-bar svg {
     color: #0d1116;
+  }
+
+  .location svg {
+      color: #0d1116;
   }
 
   .work-card {

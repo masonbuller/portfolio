@@ -22,7 +22,7 @@ function Main() {
           <p>Software Developer</p>
           <div className="location">
             <LocationOnIcon/>
-            <p>Milwaukee, WI - Open to positions in Chicago, IL</p>
+            <h3>Milwaukee, WI - Open to positions in Chicago, IL</h3>
           </div>
 
           <div className="mobile_social_icons">
