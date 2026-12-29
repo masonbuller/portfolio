@@ -14,7 +14,6 @@ const programmingLanguages = [
 
 const toolsTechnologies = [
     "GitHub",
-    "Jenkins",
     "GitHub Actions",
     "Visual Studio",
     "Fortify",
